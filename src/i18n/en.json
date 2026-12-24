@@ -140,7 +140,7 @@
   },
   "facilities": {
     "title": "Visitor Services & Nearby Facilities",
-    "intro": "Everything below is described by type only. This is a visitor information page: no specific business, brand or property is recommended or endorsed, and prices and opening hours can change without notice.",
+    "intro": "Everything below is described by type only. This is a non-profit information page: no specific business, brand or property is recommended or endorsed, and prices and opening hours can change without notice.",
     "cards": [
       {
         "icon": "♿",
@@ -384,7 +384,7 @@
     "dataValue": "Live conditions: numerical forecast data (Open-Meteo, CC BY 4.0). Climate normals: 1991–2020 thirty-year averages for Siem Reap Province, the WMO reference period for long-term averages.",
     "dataNote": "Weather figures describe the Siem Reap town area and refresh automatically; climate figures are long-term averages and cannot describe a single day.",
     "title": "Sources & References",
-    "intro": "This page is an independent visitor information guide. The facts below come from the public sources listed here, and nothing on this page is a commercial recommendation.",
+    "intro": "This page is a non-profit visitor information guide. The facts below come from the public sources listed here, and nothing on this page is a commercial recommendation.",
     "ratingLabel": "Reviews",
     "syncedLabel": "Synced",
     "syncedValue": "October 2026",
@@ -463,7 +463,7 @@
   },
   "footer": {
     "siteName": "Siem Reap Art Center Night Market",
-    "tagline": "An independent visitor guide. This site does not handle bookings.",
+    "tagline": "An independent non-profit visitor information guide — not a booking or commercial site.",
     "disclaimer": "This website is an independent travel information project. We are not affiliated with any government agency or official organization.",
     "rights": "© {year} Siem Reap Art Center Night Market · All rights reserved",
     "navTitle": "Sections",
@@ -736,7 +736,7 @@
       { "icon": "🐘", "title": "Avoid wildlife and antique products", "desc": "Do not buy ivory, tortoiseshell, animal bone, feathers or objects sold as antiques or temple artefacts. That trade is illegal, harms wildlife and cannot be exported lawfully." },
       { "icon": "🙏", "title": "Respect the working day", "desc": "Stalls are small and often run by one person. Do not block an aisle to take photographs, do not rearrange a display without asking, and move on when a vendor is serving other customers." }
     ],
-    "note": "This page is provided for visitor information: it names no business, accepts no sponsorship and takes no commission from any purchase made by readers."
+    "note": "This page is written as non-commercial information: it names no business, accepts no sponsorship and takes no commission from any purchase made by readers."
   },
   "compare": {
     "title": "Art Center Night Market vs Other Siem Reap Night Markets",
@@ -754,7 +754,7 @@
     "privacy": {
       "title": "Privacy Policy",
       "sections": [
-        { "h": "Overview", "p": "This independent guide does not sell products or services and does not require user accounts. We collect only the minimal technical data needed to serve the site." },
+        { "h": "Overview", "p": "This non-profit guide does not sell products or services and does not require user accounts. We collect only the minimal technical data needed to serve the site." },
         { "h": "Analytics & Logs", "p": "We use Google Analytics 4 (measurement ID G-HXM22WWPKP) to understand aggregate traffic such as page views, language and approximate country. Standard server logs (such as access time and page viewed) may also be processed to keep the site running. No personally identifying profiles are built or shared by us." },
         { "h": "Cookies", "p": "The site uses essential storage only for language preference, plus the analytics cookies set by Google Analytics 4 described above. We do not use advertising or cross-site tracking cookies." },
         { "h": "Third-party Ratings & Reviews", "p": "Aggregate rating and review counts published by Google Maps are displayed on this page with their source stated. No review text, reviewer names or reviewer profiles are copied onto this site." },
